@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Base resets & global styles ────────────────────────────── */
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+/* ── Leaflet container fix ─────────────────────────────────── */
+.leaflet-container {
+  width: 100%;
+  height: 100%;
+  border-radius: 0.75rem;
+  z-index: 1;
+}
+
+/* ── Custom pulse animation for damage marker ──────────────── */
+@keyframes pulse-ring {
+  0%   { transform: scale(0.8); opacity: 1; }
+  100% { transform: scale(2.4); opacity: 0; }
+}
+
+@keyframes pulse-dot {
+  0%   { transform: scale(1); }
+  50%  { transform: scale(1.15); }
+  100% { transform: scale(1); }
+}
+
+.marker-pulse-ring {
+  animation: pulse-ring 1.8s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
+}
+
+.marker-pulse-dot {
+  animation: pulse-dot 1.8s cubic-bezier(0.455, 0.03, 0.515, 0.955) infinite;
+}
+
+/* ── Alert banner slide-in ─────────────────────────────────── */
+@keyframes slide-down {
+  0%   { transform: translateY(-100%); opacity: 0; }
+  100% { transform: translateY(0);     opacity: 1; }
+}
+
+.animate-slide-down {
+  animation: slide-down 0.5s ease-out forwards;
+}
+
+/* ── Fade-in for notification card ─────────────────────────── */
+@keyframes fade-in-up {
+  0%   { transform: translateY(16px); opacity: 0; }
+  100% { transform: translateY(0);    opacity: 1; }
+}
+
+.animate-fade-in-up {
+  animation: fade-in-up 0.6s ease-out forwards;
+}
+
+/* ── Status badge glow ─────────────────────────────────────── */
+@keyframes glow-red {
+  0%, 100% { box-shadow: 0 0 8px 2px rgba(239, 68, 68, 0.35); }
+  50%      { box-shadow: 0 0 20px 6px rgba(239, 68, 68, 0.55); }
+}
+
+.glow-danger {
+  animation: glow-red 2s ease-in-out infinite;
+}

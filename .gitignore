@@ -1,0 +1,23 @@
+# ── Dependencies ──
+node_modules
+server/node_modules
+
+# ── Build output ──
+dist
+build
+
+# ── Secrets — never commit real credentials ──
+.env
+.env.*
+!.env.example
+
+# ── Vercel CLI (contains project/account links) ──
+.vercel
+
+# ── OS / editor noise ──
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+.vscode
+.idea
