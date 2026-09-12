@@ -1,19 +1,14 @@
 # CropGuard AI 🌾🛰️
 
-<div align="center">
+### [🚀 Live Demo — cropguard-ai-murex.vercel.app](https://cropguard-ai-murex.vercel.app)
 
-[![Live Demo](https://img.shields.io/badge/🚀_Live_Demo-Try_It_Now-2EC4B6?style=for-the-badge)](https://cropguard-ai-murex.vercel.app)
-[![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=for-the-badge&logo=github)](https://github.com/Samanaaziz0/cropguard-ai)
+<p align="center">
+<a href="https://cropguard-ai-murex.vercel.app"><img src="https://img.shields.io/badge/🌐_OPEN_LIVE_SITE-Click_Here-2EC4B6?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+</p>
 
-**Satellite crop-health monitoring with automatic drought damage detection, Urdu SMS alerts and instant relief disbursement — built for Pakistan's farmers.**
+> **Demo account:** CNIC `3520212345671` · password `demo1234`
 
-[**→ Try it live**](https://cropguard-ai-murex.vercel.app) · **Demo account:** CNIC `3520212345671` · password `demo1234`
-
-</div>
-
----
-
-> A farmer registers once, pins every field on a map, and CropGuard AI watches it from space. The moment drought damage is detected in the satellite data, three things happen automatically: an **SMS alert in Urdu** lands on the farmer's phone, **PKR 45,000 relief** is recorded against their verified CNIC, and a **field-specific recovery plan** appears on their dashboard.
+> Satellite crop-health monitoring with automatic drought damage detection, Urdu SMS alerts and instant relief disbursement — built for Pakistan's farmers.
 
 ---
 
