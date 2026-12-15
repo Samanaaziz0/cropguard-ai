@@ -1,6 +1,6 @@
 # CropGuard AI 🌾🛰️
 
-### [🚀 Live Demo — cropguard-ai-murex.vercel.app](https://cropguard-ai-murex.vercel.app)
+### [Live Demo — cropguard-ai-murex.vercel.app](https://cropguard-ai-murex.vercel.app)
 
 <p align="center">
 <a href="https://cropguard-ai-murex.vercel.app"><img src="https://img.shields.io/badge/🌐_OPEN_LIVE_SITE-Click_Here-2EC4B6?style=for-the-badge&logo=vercel&logoColor=white" /></a>
