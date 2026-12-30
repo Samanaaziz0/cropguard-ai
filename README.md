@@ -106,5 +106,3 @@ Copy `server/.env.example` → `server/.env`. See the example file for the full 
 - Mobile app / USSD channel for feature-phone users
 
 ---
-
-*Hackathon prototype — built with care for Pakistan's farmers.* 🇵🇰
